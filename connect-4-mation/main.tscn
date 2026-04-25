@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://30kc8ilyxufd"]
+
+[ext_resource type="Script" uid="uid://bpi3pe7607nx4" path="res://main.gd" id="1_0xm2m"]
+[ext_resource type="Script" uid="uid://c6bdi4apk71ee" path="res://board.gd" id="2_h2yge"]
+
+[node name="Main" type="Node2D" unique_id=634419991]
+script = ExtResource("1_0xm2m")
+
+[node name="Board" type="Node2D" parent="." unique_id=1360216693]
+script = ExtResource("2_h2yge")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1090938816]
